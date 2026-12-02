@@ -31,6 +31,14 @@ th:first-child,td:first-child{text-align:left}th{color:var(--mut);font-weight:60
 <div class="sub" style="margin-bottom:4px">제작: <b>나대식</b></div>
 <div class="sub">평균보수 합계 = 정규직(일반정규직) 1인당 기본급 + 고정수당 + 급여성 복리후생비 + 성과상여금 (실적수당 제외) · 신입사원 초임 = 원자료의 「신입사원 초임 > 합계」 그대로 · 단위: 만원(원자료 천원 ÷ 10) · 355개 기관</div>
 
+<div class="adfit" style="display:flex;justify-content:center;margin-top:16px">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit = "DAN-JCoF3AXPsYTkj5J4"
+data-ad-width = "320"
+data-ad-height = "100"></ins>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+</div>
+
 <div class="card">
 <h2>기관 검색 · 비교</h2>
 <div class="row">
@@ -155,6 +163,6 @@ function rank(){const t=document.getElementById('rank');t.innerHTML='';const yi=
  document.getElementById('rcount').textContent=L.length+'개 기관'}
 document.getElementById('rq').oninput=rank;ry.onchange=rank;
 window.addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeout(chart,120)});
-['전남대학교병원','분당서울대학교병원','서울대학교병원','전북대학교병원','경북대학교병원','부산대학교병원','충남대학교병원','충북대학교병원'].filter(n=>byName.has(n)).forEach(n=>sel.push(n));cur=sel[0]||null;
+['한국전력공사','한국산업은행','기술보증기금'].filter(n=>byName.has(n)).forEach(n=>sel.push(n));cur=sel[0]||null;
 render();
 </script></body></html>
